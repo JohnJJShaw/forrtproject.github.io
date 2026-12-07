@@ -37,7 +37,7 @@
         "Open Data",
         ""
     ],
-    "forrt_clusters_new": "",
+    "forrt_clusters_new": "Replication Crisis and Credibility Revolution, FAIR data and materials, Ways of Working",
     "forrt_sub_clusters": "",
     "doi": "",
     "in-clusters": false,

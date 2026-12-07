@@ -29,7 +29,7 @@
     "tags": [
         "Data management"
     ],
-    "forrt_clusters_new": "",
+    "forrt_clusters_new": "FAIR data and materials",
     "forrt_sub_clusters": "",
     "doi": "",
     "in-clusters": false,

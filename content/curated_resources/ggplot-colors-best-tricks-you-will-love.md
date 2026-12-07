@@ -30,7 +30,7 @@
     "tags": [
         "Data visualisation"
     ],
-    "forrt_clusters_new": "",
+    "forrt_clusters_new": "Transparency and reproducibility in computation and analysis",
     "forrt_sub_clusters": "",
     "doi": "",
     "in-clusters": false,
