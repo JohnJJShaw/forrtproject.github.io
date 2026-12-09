@@ -70,7 +70,7 @@
         "Italian",
         "Japanese",
         "Polish",
-        "Portugese",
+        "Portuguese",
         "Serbian"
     ],
     "conditions_of_use": "CC BY",

@@ -31,7 +31,7 @@
     "tags": [
         "Animal Research",
         "Comparative Psychology",
-        "Pre-registration",
+        "Preregistration",
         "Replication",
         "Reproducibility",
         "Reproducible Research"

@@ -22,7 +22,7 @@
         "French",
         "Spanish",
         "German",
-        "Portugese",
+        "Portuguese",
         "Turkish",
         "Greek",
         "Slovak",

@@ -2,7 +2,7 @@
     "exclude": "",
     "timestamp": "2020-05-08T09:09:04.110Z",
     "title": "Degrees of Freedom Tutorial",
-    "link_to_resource": "http://ron.dotsch.org/degrees-of-freedom/",
+    "link_to_resource": "https://web.archive.org/web/20220116214609/https://rondotsch.nl/degrees-of-freedom/",
     "creators": [
         "Ron Dotsch"
     ],

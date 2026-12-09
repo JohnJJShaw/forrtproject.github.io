@@ -36,7 +36,7 @@
         "Development",
         "Longitudinal",
         "Open Science",
-        "Pre-registration",
+        "Preregistration",
         "Replication",
         "Reproducibility"
     ],

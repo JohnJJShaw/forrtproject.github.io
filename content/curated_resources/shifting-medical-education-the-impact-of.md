@@ -33,7 +33,7 @@
     ],
     "tags": [
         "Medical Education",
-        "Open Educational Resources (OER)",
+        "Open Educational Resources",
         "Project Tulip",
         "Accessibility",
         "Collaboration"

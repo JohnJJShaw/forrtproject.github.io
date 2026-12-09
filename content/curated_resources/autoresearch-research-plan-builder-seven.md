@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/8/2026 0:34:39",
     "title": "AutoResearch Research Plan Builder \u2014 seven decisions before a model run",
     "link_to_resource": "https://autoresearch.me/en/research-plan/",

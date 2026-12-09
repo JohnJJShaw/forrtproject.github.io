@@ -42,7 +42,7 @@
     "tags": [
         "Open Science",
         "Open Educational Resources",
-        "Pre-registration",
+        "Preregistration",
         "Replication",
         "Paper-in-a-day"
     ],

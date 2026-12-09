@@ -58,7 +58,7 @@
         "Academic Life and Culture"
     ],
     "tags": [
-        "Open Scholarship; Pedagogy; Higher Education; Teaching; Mentorship; Research Training; Open Educational Resources (OER)"
+        "Open Scholarship; Pedagogy; Higher Education; Teaching; Mentorship; Research Training; Open Educational Resources"
     ],
     "forrt_clusters_new": "Replication Crisis and Credibility Revolution, Academic Structures and Institutions",
     "forrt_sub_clusters": "Proposed science improvement initiatives on statistics, measurement, teaching, data sharing, code sharing, pre-registration, & replication",

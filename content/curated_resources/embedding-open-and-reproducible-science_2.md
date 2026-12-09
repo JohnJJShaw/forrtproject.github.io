@@ -47,7 +47,7 @@
         "Academic Life and Culture"
     ],
     "tags": [
-        "Open Scholarship; Research Training; Higher Education; Pedagogy; Teaching Resources; Lesson Plans; Open Educational Resources (OER)"
+        "Open Scholarship; Research Training; Higher Education; Pedagogy; Teaching Resources; Lesson Plans; Open Educational Resources"
     ],
     "forrt_clusters_new": "Ways of Working",
     "forrt_sub_clusters": "Proposed science improvement initiatives on statistics, measurement, teaching, data sharing, code sharing, pre-registration, & replication, Research with students (under- and graduate)",

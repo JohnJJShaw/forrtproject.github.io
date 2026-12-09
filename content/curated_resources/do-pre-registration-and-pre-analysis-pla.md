@@ -33,7 +33,7 @@
     ],
     "tags": [
         "Pre-analysis Plan",
-        "Pre-registration",
+        "Preregistration",
         "p-Hacking",
         "Publication Bias",
         "Research Credibility"
