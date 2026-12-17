@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 11:47:48",
     "title": "Gee Searchable PDF OCR",
     "link_to_resource": "https://gee.app/tools/ocr-pdf/",

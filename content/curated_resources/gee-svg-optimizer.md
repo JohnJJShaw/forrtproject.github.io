@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 16:51:21",
     "title": "Gee SVG Optimizer",
     "link_to_resource": "https://gee.app/tools/svg-optimizer/",

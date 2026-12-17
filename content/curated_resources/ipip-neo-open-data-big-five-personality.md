@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 16:43:48",
     "title": "IPIP-NEO Open Data: Big Five personality statistics",
     "link_to_resource": "https://ipipneo.com/en/research",

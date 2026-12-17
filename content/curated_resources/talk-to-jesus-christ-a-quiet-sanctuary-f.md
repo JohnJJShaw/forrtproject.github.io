@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:49",
     "title": "Talk To Jesus Christ \u2014 A quiet sanctuary for voice & written conversation rooted in",
     "link_to_resource": "https://talktochrist.app/",

@@ -37,7 +37,7 @@
         "GitLab",
         "Jupyter Notebooks",
         "Open Scholarship Tools and Technologies",
-        "Open Science Framework",
+        "OSF",
         "R",
         "Reproducibility",
         "ReproZip",

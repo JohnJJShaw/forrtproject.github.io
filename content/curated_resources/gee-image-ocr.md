@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 12:47:17",
     "title": "Gee Image OCR",
     "link_to_resource": "https://gee.app/tools/image-ocr/",

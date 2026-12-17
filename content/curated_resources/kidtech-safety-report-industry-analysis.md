@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:42",
     "title": "KidTech Safety Report \u2014 Industry analysis, COPPA compliance news, and child safety t",
     "link_to_resource": "https://kidsafetech.co",

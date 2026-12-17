@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 14:22:32",
     "title": "Gee Online Image Compressor & Converter",
     "link_to_resource": "https://gee.app/tools/image-studio/",

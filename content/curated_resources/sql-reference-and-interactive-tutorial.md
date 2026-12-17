@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/15/2026 9:26:45",
     "title": "SQL Reference and Interactive Tutorial",
     "link_to_resource": "https://webcheatsheet.com/sql/index",

@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/12/2026 18:41:00",
     "title": "What is a systematic review protocol, and do you have to register it?",
     "link_to_resource": "https://meta-analysis360.com/academy/planning-protocol-and-prospero",

@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:25:00",
     "title": "@stayboba/autoblog \u2014 Config-driven SEO/GEO autoblog pipeline with keyword researc",
     "link_to_resource": "https://stayboba.com/autoblog",

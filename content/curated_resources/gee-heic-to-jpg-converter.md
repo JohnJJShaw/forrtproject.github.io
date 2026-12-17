@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 13:58:31",
     "title": "Gee HEIC to JPG Converter",
     "link_to_resource": "https://gee.app/tools/heic-to-jpg/",

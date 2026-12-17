@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 5:57:18",
     "title": "Gee Prompt Privacy Redactor",
     "link_to_resource": "https://gee.app/tools/prompt-redactor/",

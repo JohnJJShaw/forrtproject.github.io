@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/15/2026 10:03:00",
     "title": "Before you pay for a paper, check PubMed",
     "link_to_resource": "https://medneed.com/resources/free-paper",

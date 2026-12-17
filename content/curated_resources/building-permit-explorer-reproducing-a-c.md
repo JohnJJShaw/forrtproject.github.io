@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/13/2026 19:31:39",
     "title": "Building Permit Explorer \u2014 Reproducing a Change in Housing Mix",
     "link_to_resource": "https://bidmere.com/resources/building-permit-explorer/",

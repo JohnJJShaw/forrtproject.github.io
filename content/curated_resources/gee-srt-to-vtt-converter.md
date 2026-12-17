@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 12:47:25",
     "title": "Gee SRT to VTT Converter",
     "link_to_resource": "https://gee.app/tools/subtitle-toolkit/",

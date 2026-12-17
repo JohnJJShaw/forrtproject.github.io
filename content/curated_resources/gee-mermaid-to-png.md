@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 11:25:50",
     "title": "Gee Mermaid to PNG",
     "link_to_resource": "https://gee.app/tools/mermaid-to-png/",

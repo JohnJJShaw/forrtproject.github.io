@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "10/9/2026 13:34:59",
     "title": "Mermaid Live Editor",
     "link_to_resource": "https://mermaid-live-editor.com/",

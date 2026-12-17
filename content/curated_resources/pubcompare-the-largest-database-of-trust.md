@@ -1,10 +1,10 @@
 {
     "exclude": "",
     "timestamp": "12/12/2024 9:22:46",
-    "title": "Pubcompare : The largest database of trusted experimental protocols",
+    "title": "PubCompare: The largest database of trusted experimental protocols",
     "link_to_resource": "https://www.pubcompare.ai/",
     "creators": [
-        ""
+        "Biowebspin SA (PubCompare)"
     ],
     "material_type": [
         "AI-search engine"
@@ -13,7 +13,7 @@
         "College / Upper Division (Undergraduates)",
         "Graduate / Professional"
     ],
-    "abstract": "",
+    "abstract": "PubCompare lets users search experimental protocols drawn from publications, preprints, and patents by technique, model, or application. It displays the products used and links to the original sources.",
     "language": [
         "English"
     ],

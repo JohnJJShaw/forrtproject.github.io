@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 14:31:58",
     "title": "Gee Compress an Image to 100 KB or Less",
     "link_to_resource": "https://gee.app/tools/compress-image-to-100kb/",

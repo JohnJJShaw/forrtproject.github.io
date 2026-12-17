@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "10/16/2026 15:40:28",
     "title": "Sanctions list data: dates of birth, names and IDs",
     "link_to_resource": "https://www.sanctionskit.com/resources/sanctions-list-identifiers-2026-09",

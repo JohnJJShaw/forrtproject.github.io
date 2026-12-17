@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:54",
     "title": "AgentLedGrowth \u2014 Research repository & enterprise directory for Agent-Led Gro",
     "link_to_resource": "https://agentledgrowth.com",

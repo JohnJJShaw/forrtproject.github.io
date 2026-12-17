@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 14:22:33",
     "title": "Gee Local 2\u00d7 / 4\u00d7 Image Upscaler",
     "link_to_resource": "https://gee.app/tools/image-upscaler/",

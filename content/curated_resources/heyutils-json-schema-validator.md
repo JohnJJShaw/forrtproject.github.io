@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "10/14/2026 8:29:25",
     "title": "HeyUtils JSON Schema Validator",
     "link_to_resource": "https://heyutils.com/tools/json-schema-validator/",

@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 12:47:21",
     "title": "Gee Color Contrast Checker",
     "link_to_resource": "https://gee.app/tools/contrast-checker/",

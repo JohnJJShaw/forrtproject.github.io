@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 10:41:21",
     "title": "Gee CSV to JSON Converter",
     "link_to_resource": "https://gee.app/tools/csv-json-converter/",

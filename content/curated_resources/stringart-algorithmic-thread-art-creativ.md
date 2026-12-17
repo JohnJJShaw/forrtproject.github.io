@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/29/2026 9:45:24",
     "title": "StringArt \u2014 Algorithmic Thread Art & Creative Math Geometry Generator",
     "link_to_resource": "https://stayboba.com/stringart",

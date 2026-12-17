@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/16/2026 1:51:58",
     "title": "Scholar Skills Market",
     "link_to_resource": "https://scholarskill.com/en?utm_source=forrt&utm_medium=directory&utm_campaign=scholarskill_listing",

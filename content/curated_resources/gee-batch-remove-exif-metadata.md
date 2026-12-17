@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 10:13:22",
     "title": "Gee Batch Remove EXIF Metadata",
     "link_to_resource": "https://gee.app/tools/batch-remove-exif/",

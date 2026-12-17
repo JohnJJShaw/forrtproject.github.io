@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "10/28/2026 3:50:08",
     "title": "PewTranslate Census Language Lookup",
     "link_to_resource": "https://pewtranslate.com/en/guides/languages-spoken-by-zip-code",

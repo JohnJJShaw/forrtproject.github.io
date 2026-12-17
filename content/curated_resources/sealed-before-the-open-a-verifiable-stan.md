@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/22/2026 22:40:11",
     "title": "Sealed Before the Open: A Verifiable Standard for Measuring AI Forecasts of Financial Markets",
     "link_to_resource": "https://doi.org/10.5281/zenodo.23552697",

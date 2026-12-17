@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 8:44:24",
     "title": "Which key matches the same asset across refreshes?",
     "link_to_resource": "https://spreadsheettoapp.ai/case-studies/toronto-bike-parking-status#verify-asset-id-joins",

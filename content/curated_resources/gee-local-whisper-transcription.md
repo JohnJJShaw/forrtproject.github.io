@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 6:44:50",
     "title": "Gee Local Whisper Transcription",
     "link_to_resource": "https://gee.app/tools/local-transcription/",

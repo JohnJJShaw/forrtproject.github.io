@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/12/2026 20:13:02",
     "title": "Validating a freshness CSV",
     "link_to_resource": "https://onlyfreemodels.com/research/validating-a-freshness-csv#compare-aggregate-exports",

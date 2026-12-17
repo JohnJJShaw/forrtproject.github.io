@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 13:48:25",
     "title": "Gee Markdown to Word Converter",
     "link_to_resource": "https://gee.app/tools/markdown-to-word/",

@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 10:17:44",
     "title": "Gee Local CSV / JSON SQL Explorer",
     "link_to_resource": "https://gee.app/tools/local-csv-sql-explorer/",

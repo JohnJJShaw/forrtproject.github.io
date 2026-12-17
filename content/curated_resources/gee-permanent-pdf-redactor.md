@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 8:09:16",
     "title": "Gee Permanent PDF Redactor",
     "link_to_resource": "https://gee.app/tools/redact-pdf/",

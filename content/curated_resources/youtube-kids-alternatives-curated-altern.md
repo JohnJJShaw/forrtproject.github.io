@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:39",
     "title": "YouTube Kids Alternatives \u2014 Curated alternatives to YouTube Kids that give parents real ",
     "link_to_resource": "https://youtubekidsalternatives.com",

@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 12:47:10",
     "title": "Gee Graphviz Online DOT Editor",
     "link_to_resource": "https://gee.app/tools/graphviz-online/",

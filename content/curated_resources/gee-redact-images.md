@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 6:27:08",
     "title": "Gee Redact Images",
     "link_to_resource": "https://gee.app/tools/image-redactor/",

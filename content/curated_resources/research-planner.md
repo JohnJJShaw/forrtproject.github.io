@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 15:13:54",
     "title": "Research Planner",
     "link_to_resource": "https://userhub.com.bd/ux-lab/tools/research-planner/",

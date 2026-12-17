@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/9/2026 22:38:01",
     "title": "CSV Compare: Check what changed between two data releases",
     "link_to_resource": "https://bizntools.com/data/csv-compare",

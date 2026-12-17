@@ -33,7 +33,6 @@
         "Open Infrastructure",
         "Open Research",
         "Open Science",
-        "Open Science Framework",
         "Open Source",
         "OSF",
         "Osfr",

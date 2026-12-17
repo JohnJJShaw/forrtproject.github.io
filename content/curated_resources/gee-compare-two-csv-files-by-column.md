@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 5:39:31",
     "title": "Gee Compare Two CSV Files by Column",
     "link_to_resource": "https://gee.app/tools/compare-csv-files/",

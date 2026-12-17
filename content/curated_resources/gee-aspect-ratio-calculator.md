@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 14:31:59",
     "title": "Gee Aspect Ratio Calculator",
     "link_to_resource": "https://gee.app/tools/aspect-ratio-calculator/",

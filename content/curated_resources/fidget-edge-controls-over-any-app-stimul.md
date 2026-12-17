@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:51",
     "title": "Fidget \u2014 Edge controls over any app. Stimulate or settle, without loo",
     "link_to_resource": "https://stayboba.com/fidget",

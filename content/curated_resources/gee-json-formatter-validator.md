@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 12:47:14",
     "title": "Gee JSON Formatter & Validator",
     "link_to_resource": "https://gee.app/tools/json-formatter/",

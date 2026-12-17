@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/12/2026 18:41:57",
     "title": "How do I document my search so someone else could repeat it?",
     "link_to_resource": "https://meta-analysis360.com/academy/search-documenting-your-search",

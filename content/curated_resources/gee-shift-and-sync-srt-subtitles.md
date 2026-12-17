@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 13:58:30",
     "title": "Gee Shift and Sync SRT Subtitles",
     "link_to_resource": "https://gee.app/tools/subtitle-time-shifter/",

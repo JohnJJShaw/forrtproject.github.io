@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "10/16/2026 0:17:24",
     "title": "EveryTool4U JSON to CSV Converter",
     "link_to_resource": "https://everytool4u.com/tools/json-to-csv",

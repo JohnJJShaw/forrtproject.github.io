@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 22:31:14",
     "title": "Spatial Cross-Validation Block Size Calculator",
     "link_to_resource": "https://panacalc.com/spatial-cross-validation-block-size-calculator/",

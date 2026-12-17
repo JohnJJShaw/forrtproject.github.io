@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:35",
     "title": "YouTube Safety Guide \u2014 Independent parent guides and side-by-side reviews of YouTub",
     "link_to_resource": "https://youtubesafetyguide.com",

@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/1/2026 7:04:37",
     "title": "Express Entry Invited Candidates: Reproducibility Lab (2026)",
     "link_to_resource": "https://makimmigration.ca/express-entry-invited-candidates-reproducibility-lab-2026/",

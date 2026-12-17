@@ -33,7 +33,6 @@
         "Education Research",
         "Open Data",
         "Open Science",
-        "Open Science Framework",
         "OSF",
         "Osfr",
         "R for Researchers",

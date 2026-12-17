@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/5/2026 19:19:40",
     "title": "IRCC and ESDC Open Data Field Guide: What Each Canadian Immigration Dataset Actually Counts",
     "link_to_resource": "https://makimmigration.ca/immigration-open-data-field-guide/",

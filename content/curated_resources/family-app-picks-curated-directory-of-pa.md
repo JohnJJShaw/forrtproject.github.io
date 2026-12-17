@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:44",
     "title": "Family App Picks \u2014 Curated directory of parent-approved educational and family ",
     "link_to_resource": "https://familypicks.app",

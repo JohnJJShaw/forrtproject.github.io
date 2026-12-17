@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "10/21/2026 15:10:34",
     "title": "Hello Keyboard Combine Two Columns",
     "link_to_resource": "https://tools.hellokeyboard.com/combine-two-columns/",

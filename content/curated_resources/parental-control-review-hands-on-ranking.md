@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:37",
     "title": "Parental Control Review \u2014 Hands-on rankings and real parent reviews of screen-time and",
     "link_to_resource": "https://parentalcontrolreview.com",

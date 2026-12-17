@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 14:15:22",
     "title": "Gee Merge Odd and Even PDF Pages",
     "link_to_resource": "https://gee.app/tools/interleave-pdf-pages/",

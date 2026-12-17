@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "10/6/2026 10:14:28",
     "title": "Deletion, erasure, and what the marker test can actually prove",
     "link_to_resource": "https://web.archive.org/web/20261019081800/https://stemdust.com/posts/deletion-erasure-and-what-the-marker-test-can-actually-prove",

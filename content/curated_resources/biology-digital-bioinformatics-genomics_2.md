@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:13:45",
     "title": "Biology.digital \u2014 Bioinformatics, Genomics & Computational Biology Benchmark Directory",
     "link_to_resource": "https://biology.digital",

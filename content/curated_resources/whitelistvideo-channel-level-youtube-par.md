@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:34",
     "title": "WhitelistVideo \u2014 Channel-level YouTube parental control for kids \u2014 strict whi",
     "link_to_resource": "https://whitelist.video",

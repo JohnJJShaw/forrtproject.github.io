@@ -29,7 +29,6 @@
     "tags": [
         "Center for Open Science",
         "Open Science",
-        "Open Science Framework",
         "Open Science Research Lifecycle",
         "OSF",
         "Reproducibility",

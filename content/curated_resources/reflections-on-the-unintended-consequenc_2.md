@@ -33,7 +33,7 @@
     ],
     "tags": [
         "Metascience",
-        "Science Reform",
+        "Scientific Reform",
         "Methodology",
         "Philosophy of Science"
     ],

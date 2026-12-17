@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/4/2026 7:36:09",
     "title": "Gee Text Diff",
     "link_to_resource": "https://gee.app/tools/text-diff/",

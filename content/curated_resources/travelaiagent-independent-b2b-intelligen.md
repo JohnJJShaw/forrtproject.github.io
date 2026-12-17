@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "11/28/2026 22:24:56",
     "title": "TravelAIAgent \u2014 Independent B2B intelligence directory and reviews of AI too",
     "link_to_resource": "https://travelaiagent.org",

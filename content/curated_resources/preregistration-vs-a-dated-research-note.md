@@ -1,5 +1,5 @@
 {
-    "exclude": "",
+    "exclude": true,
     "timestamp": "12/14/2026 16:45:44",
     "title": "Preregistration vs. a Dated Research Notebook",
     "link_to_resource": "https://ascensionpeptides.net/preregistration-vs-dated-research-notebook/",
