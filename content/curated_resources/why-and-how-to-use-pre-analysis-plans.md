@@ -43,5 +43,6 @@
     "doi": "10.2139/ssrn.4307172",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

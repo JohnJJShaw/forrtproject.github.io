@@ -42,5 +42,6 @@
     "doi": "10.24602/sjpr.62.3_221",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

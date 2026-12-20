@@ -42,5 +42,6 @@
     "doi": "10.1145/3290607.3312862",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

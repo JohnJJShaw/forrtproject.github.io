@@ -48,5 +48,6 @@
     "doi": "10.1016/j.forsciint.2024.111934",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

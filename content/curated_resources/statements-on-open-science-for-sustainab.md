@@ -59,5 +59,6 @@
     "doi": "10.5334/dsj-2024-049",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

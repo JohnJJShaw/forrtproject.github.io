@@ -40,5 +40,6 @@
     "doi": "10.1001/jama.1990.03440100097014",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

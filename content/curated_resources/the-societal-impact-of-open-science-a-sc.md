@@ -49,5 +49,6 @@
     "doi": "10.31235/osf.io/tqrwg",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

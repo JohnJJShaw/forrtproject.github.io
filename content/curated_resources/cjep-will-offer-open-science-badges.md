@@ -37,5 +37,6 @@
     "doi": "10.1037/cep0000128",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

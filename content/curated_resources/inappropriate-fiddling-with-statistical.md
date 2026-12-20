@@ -37,5 +37,6 @@
     "doi": "10.1371/journal.pone.0046363",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

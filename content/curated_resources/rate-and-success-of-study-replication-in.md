@@ -36,5 +36,6 @@
     "doi": "10.7717/peerj.7654",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

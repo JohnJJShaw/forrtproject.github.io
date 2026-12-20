@@ -42,5 +42,6 @@
     "doi": "10.36850/mr9",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

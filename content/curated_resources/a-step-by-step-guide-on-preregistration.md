@@ -45,5 +45,6 @@
     "doi": "10.1037/abn0000424",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

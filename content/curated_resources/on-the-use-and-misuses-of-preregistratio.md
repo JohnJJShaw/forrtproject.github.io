@@ -45,5 +45,6 @@
     "doi": "10.31234/osf.io/g7dn2",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

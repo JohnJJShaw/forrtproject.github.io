@@ -47,5 +47,6 @@
     "doi": "10.1007/s00106-024-01465-4",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -49,5 +49,6 @@
     "doi": "10.1037/pag0000606",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

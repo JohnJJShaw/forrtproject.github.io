@@ -43,5 +43,6 @@
     "doi": "10.1037/teo0000301",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

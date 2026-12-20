@@ -47,5 +47,6 @@
     "doi": "10.1001/jamainternmed.2023.4073",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

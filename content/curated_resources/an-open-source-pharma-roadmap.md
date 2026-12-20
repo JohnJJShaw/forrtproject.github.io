@@ -53,5 +53,6 @@
     "doi": "10.1371/journal.pmed.1002276",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

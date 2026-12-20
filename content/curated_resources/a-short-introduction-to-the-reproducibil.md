@@ -35,5 +35,6 @@
     "doi": "10.5334/jeps.469",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

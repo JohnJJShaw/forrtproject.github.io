@@ -46,5 +46,6 @@
     "doi": "10.1186/s12913-024-10764-z",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

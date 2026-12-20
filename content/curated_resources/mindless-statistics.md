@@ -38,5 +38,6 @@
     "doi": "10.1016/j.socec.2004.09.033",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

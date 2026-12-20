@@ -35,5 +35,6 @@
     "doi": "10.17763/haer.48.3.t490261645281841",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

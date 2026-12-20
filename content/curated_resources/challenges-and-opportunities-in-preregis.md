@@ -53,5 +53,6 @@
     "doi": "10.1037/pag0000611",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

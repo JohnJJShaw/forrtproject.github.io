@@ -40,5 +40,6 @@
     "doi": "10.1038/d41586-022-04386-w",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": "Gibney, E. (2022). How UK science is failing Black researchers\u2014in nine stark charts. Nature, 612, 390\u2013395. https://doi.org/10.1038/d41586-022-04386-w"
+    "apa reference": "Gibney, E. (2022). How UK science is failing Black researchers\u2014in nine stark charts. Nature, 612, 390\u2013395. https://doi.org/10.1038/d41586-022-04386-w",
+    "approved": ""
 }

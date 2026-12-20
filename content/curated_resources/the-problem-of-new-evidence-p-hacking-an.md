@@ -45,5 +45,6 @@
     "doi": "10.33392/diam.1587",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

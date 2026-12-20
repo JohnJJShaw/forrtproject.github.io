@@ -46,5 +46,6 @@
     "doi": "10.5438/xcnb-0j33",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

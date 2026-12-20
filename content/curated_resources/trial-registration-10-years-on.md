@@ -41,5 +41,6 @@
     "doi": "10.1136/bmj.h3572",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

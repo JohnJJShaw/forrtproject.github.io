@@ -43,5 +43,6 @@
     "doi": "10.31222/osf.io/vhmk2",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

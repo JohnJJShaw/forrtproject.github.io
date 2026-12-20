@@ -39,5 +39,6 @@
     "doi": "10.1017/S0140525X00011183",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

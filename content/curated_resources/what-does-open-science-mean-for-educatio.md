@@ -69,5 +69,6 @@
     "doi": "10.35542/osf.io/s73xb",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

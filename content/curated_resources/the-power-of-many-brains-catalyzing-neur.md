@@ -47,5 +47,6 @@
     "doi": "10.1016/j.scib.2024.03.006",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -4,7 +4,7 @@
     "title": "Curate Science",
     "link_to_resource": "https://curatescience.org/app/",
     "creators": [
-        ""
+        "Curate Science"
     ],
     "material_type": [
         "Data Set"
@@ -44,5 +44,6 @@
     "doi": "",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

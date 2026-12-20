@@ -39,5 +39,6 @@
     "doi": "10.1162/posc_a_00627",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -44,5 +44,6 @@
     "doi": "10.1037/a0035803",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -41,5 +41,6 @@
     "doi": "10.5465/annals.2016.0011",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

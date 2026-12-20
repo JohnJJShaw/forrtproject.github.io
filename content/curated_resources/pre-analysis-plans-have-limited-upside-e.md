@@ -52,5 +52,6 @@
     "doi": "10.1257/jep.29.3.81",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

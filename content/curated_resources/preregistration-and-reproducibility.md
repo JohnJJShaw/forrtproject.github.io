@@ -42,5 +42,6 @@
     "doi": "10.1016/j.joep.2019.01.006",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

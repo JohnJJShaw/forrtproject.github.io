@@ -37,5 +37,6 @@
     "doi": "10.1016/j.psychsport.2015.11.005",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

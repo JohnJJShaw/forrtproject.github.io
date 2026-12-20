@@ -40,5 +40,6 @@
     "doi": "10.15626/MP.2023.3797",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

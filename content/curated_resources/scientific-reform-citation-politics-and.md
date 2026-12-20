@@ -41,5 +41,6 @@
     "doi": "10.1162/qss_c_00274",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

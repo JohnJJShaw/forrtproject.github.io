@@ -1,5 +1,5 @@
 {
-    "exclude": true,
+    "exclude": "",
     "timestamp": "12/12/2026 18:41:32",
     "title": "What is publication bias, and can a funnel plot detect it?",
     "link_to_resource": "https://meta-analysis360.com/academy/analysis-missing-results-and-publication-bias",
@@ -43,5 +43,6 @@
     "doi": "",
     "in-clusters": "",
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": true
 }

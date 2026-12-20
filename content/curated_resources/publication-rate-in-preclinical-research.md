@@ -46,5 +46,6 @@
     "doi": "10.1136/bmjos-2019-100051",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

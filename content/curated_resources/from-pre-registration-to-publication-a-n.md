@@ -54,5 +54,6 @@
     "doi": "10.3389/fpsyg.2015.01549",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

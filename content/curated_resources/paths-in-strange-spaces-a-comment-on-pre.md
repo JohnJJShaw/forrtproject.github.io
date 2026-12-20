@@ -50,5 +50,6 @@
     "doi": "10.31234/osf.io/wxn58",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

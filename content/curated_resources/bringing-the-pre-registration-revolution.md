@@ -51,5 +51,6 @@
     "doi": "10.1037/cap0000221",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

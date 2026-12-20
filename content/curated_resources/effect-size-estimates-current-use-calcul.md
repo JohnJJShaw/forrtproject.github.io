@@ -38,5 +38,6 @@
     "doi": "10.1037/a0024338",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

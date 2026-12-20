@@ -40,5 +40,6 @@
     "doi": "10.1146/annurev-psych-122216-011845",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

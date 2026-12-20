@@ -60,5 +60,6 @@
     "doi": "10.17605/OSF.IO/DTB7V",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

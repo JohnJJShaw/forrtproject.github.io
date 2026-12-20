@@ -41,5 +41,6 @@
     "doi": "10.1017/XPS.2024.1",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -42,5 +42,6 @@
     "doi": "10.1111/infa.12353",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

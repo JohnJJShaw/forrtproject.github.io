@@ -42,5 +42,6 @@
     "doi": "10.1126/scitranslmed.aaf5027",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

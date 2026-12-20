@@ -51,5 +51,6 @@
     "doi": "10.31234/osf.io/28fxd",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

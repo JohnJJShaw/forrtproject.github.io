@@ -48,5 +48,6 @@
     "doi": "10.1016/j.jesp.2013.10.005",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -41,5 +41,6 @@
     "doi": "10.17605/OSF.IO/Z9XSR",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -40,5 +40,6 @@
     "doi": "10.3389/fncom.2012.00008",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

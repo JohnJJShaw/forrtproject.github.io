@@ -42,5 +42,6 @@
     "doi": "10.1007/s11845-024-03612-w",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

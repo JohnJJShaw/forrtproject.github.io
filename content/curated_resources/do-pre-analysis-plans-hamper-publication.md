@@ -38,5 +38,6 @@
     "doi": "10.1257/pandp.20201079",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

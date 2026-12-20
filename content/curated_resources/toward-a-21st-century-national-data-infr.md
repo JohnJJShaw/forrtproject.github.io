@@ -40,5 +40,6 @@
     "doi": "10.17226/27335",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

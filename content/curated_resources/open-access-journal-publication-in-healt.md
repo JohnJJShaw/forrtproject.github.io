@@ -46,5 +46,6 @@
     "doi": "10.1136/bmjebm-2022-112126",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

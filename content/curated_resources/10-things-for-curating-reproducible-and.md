@@ -41,5 +41,6 @@
     "doi": "10.15497/RDA00074",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

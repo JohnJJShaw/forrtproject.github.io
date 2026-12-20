@@ -45,5 +45,6 @@
     "doi": "10.1037/amp0001282",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

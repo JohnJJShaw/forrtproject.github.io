@@ -37,5 +37,6 @@
     "doi": "10.1037/met0000126",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

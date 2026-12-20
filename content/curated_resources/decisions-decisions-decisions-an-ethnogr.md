@@ -45,5 +45,6 @@
     "doi": "10.1007/s11948-024-00481-5",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

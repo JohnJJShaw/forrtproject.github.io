@@ -47,5 +47,6 @@
     "doi": "10.1038/nrn3475",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

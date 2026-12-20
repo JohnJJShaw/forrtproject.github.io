@@ -46,5 +46,6 @@
     "doi": "10.1037/xge0000038",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

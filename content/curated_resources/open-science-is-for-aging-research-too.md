@@ -35,5 +35,6 @@
     "doi": "10.1093/geroni/igz028",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

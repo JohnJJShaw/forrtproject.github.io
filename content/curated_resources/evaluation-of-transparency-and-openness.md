@@ -51,5 +51,6 @@
     "doi": "10.1093/ptj/pzad133",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

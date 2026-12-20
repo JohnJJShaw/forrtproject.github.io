@@ -40,5 +40,6 @@
     "doi": "10.1007/s10584-016-1880-1",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

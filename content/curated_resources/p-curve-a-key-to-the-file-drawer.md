@@ -42,5 +42,6 @@
     "doi": "10.1037/a0033242",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

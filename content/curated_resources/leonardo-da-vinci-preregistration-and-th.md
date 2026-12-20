@@ -39,5 +39,6 @@
     "doi": "10.5334/hpb.30",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

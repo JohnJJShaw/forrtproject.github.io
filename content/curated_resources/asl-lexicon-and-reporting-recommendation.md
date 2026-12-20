@@ -53,5 +53,6 @@
     "doi": "10.1002/mrm.29815",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

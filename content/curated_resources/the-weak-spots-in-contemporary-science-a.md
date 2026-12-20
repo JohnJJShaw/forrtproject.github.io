@@ -39,5 +39,6 @@
     "doi": "10.3390/ani7120090",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

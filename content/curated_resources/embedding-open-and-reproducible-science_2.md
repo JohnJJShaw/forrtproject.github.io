@@ -54,5 +54,6 @@
     "doi": "10.1037/stl0000307",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

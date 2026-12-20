@@ -43,5 +43,6 @@
     "doi": "10.1093/ajcp/aqad166",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

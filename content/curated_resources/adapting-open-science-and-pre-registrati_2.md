@@ -45,5 +45,6 @@
     "doi": "10.1002/icd.2315",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

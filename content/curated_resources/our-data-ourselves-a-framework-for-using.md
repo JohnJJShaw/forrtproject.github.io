@@ -52,5 +52,6 @@
     "doi": "10.1080/09518398.2020.1760393",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

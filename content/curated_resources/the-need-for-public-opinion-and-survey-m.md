@@ -43,5 +43,6 @@
     "doi": "10.1093/ijpor/edac040",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

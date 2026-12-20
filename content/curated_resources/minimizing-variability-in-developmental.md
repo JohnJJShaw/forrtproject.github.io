@@ -44,5 +44,6 @@
     "doi": "10.1002/cpz1.1040",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

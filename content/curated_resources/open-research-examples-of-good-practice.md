@@ -41,5 +41,6 @@
     "doi": "10.31219/osf.io/3r8hb",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

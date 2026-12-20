@@ -36,5 +36,6 @@
     "doi": "10.1207/s15327957pspr0203_4",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

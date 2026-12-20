@@ -53,5 +53,6 @@
     "doi": "10.53841/bpscog.2023.1.8.23",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -43,5 +43,6 @@
     "doi": "10.1515/ling-2019-0048",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

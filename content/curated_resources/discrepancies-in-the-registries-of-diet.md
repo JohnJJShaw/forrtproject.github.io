@@ -43,5 +43,6 @@
     "doi": "10.1001/jamanetworkopen.2019.15360",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

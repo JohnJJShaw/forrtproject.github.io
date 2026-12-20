@@ -36,5 +36,6 @@
     "doi": "10.1002/ejsp.2023",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

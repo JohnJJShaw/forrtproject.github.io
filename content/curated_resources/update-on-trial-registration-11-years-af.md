@@ -46,5 +46,6 @@
     "doi": "10.1056/NEJMsr1601330",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

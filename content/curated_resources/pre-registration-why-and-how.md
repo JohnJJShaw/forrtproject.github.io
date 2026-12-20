@@ -42,5 +42,6 @@
     "doi": "10.1002/jcpy.1208",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

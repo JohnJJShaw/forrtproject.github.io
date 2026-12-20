@@ -41,5 +41,6 @@
     "doi": "10.1016/j.dcn.2024.101388",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

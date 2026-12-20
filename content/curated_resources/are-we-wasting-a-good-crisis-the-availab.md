@@ -42,5 +42,6 @@
     "doi": "10.1525/collabra.13",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

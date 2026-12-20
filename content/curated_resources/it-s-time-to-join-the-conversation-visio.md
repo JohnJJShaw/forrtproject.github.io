@@ -43,5 +43,6 @@
     "doi": "10.31235/osf.io/ntf73",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -41,5 +41,6 @@
     "doi": "10.1002/pchj.533",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

@@ -43,5 +43,6 @@
     "doi": "10.36850/ed4",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

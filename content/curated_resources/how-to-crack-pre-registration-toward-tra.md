@@ -50,5 +50,6 @@
     "doi": "10.3389/fpsyg.2018.01831",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

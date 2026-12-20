@@ -49,5 +49,6 @@
     "doi": "10.5334/irsp.289",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

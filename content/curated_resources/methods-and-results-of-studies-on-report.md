@@ -50,5 +50,6 @@
     "doi": "10.1016/j.jclinepi.2023.05.017",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

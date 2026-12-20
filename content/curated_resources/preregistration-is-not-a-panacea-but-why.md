@@ -44,5 +44,6 @@
     "doi": "10.1016/j.tourman.2024.105061",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

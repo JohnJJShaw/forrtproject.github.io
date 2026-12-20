@@ -43,5 +43,6 @@
     "doi": "10.1037/pag0000655",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

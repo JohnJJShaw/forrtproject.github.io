@@ -53,5 +53,6 @@
     "doi": "10.1037/14805-038",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

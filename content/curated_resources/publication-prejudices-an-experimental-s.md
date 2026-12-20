@@ -39,5 +39,6 @@
     "doi": "10.1007/BF01173636",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

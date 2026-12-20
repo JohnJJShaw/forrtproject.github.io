@@ -4,7 +4,7 @@
     "title": "Awesome Reproducible Research",
     "link_to_resource": "https://github.com/leipzig/awesome-reproducible-research",
     "creators": [
-        "Jeremy Leipzig et al"
+        "Jeremy Leipzig and contributors"
     ],
     "material_type": [
         "Case Study",
@@ -45,5 +45,6 @@
     "doi": "",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

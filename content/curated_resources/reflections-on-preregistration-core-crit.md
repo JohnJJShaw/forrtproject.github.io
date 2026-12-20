@@ -45,5 +45,6 @@
     "doi": "10.36850/mr6",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

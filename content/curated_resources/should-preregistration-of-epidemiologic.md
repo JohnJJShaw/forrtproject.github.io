@@ -41,5 +41,6 @@
     "doi": "10.1097/EDE.0b013e318245c05b",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

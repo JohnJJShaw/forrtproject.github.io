@@ -50,5 +50,6 @@
     "doi": "10.1111/spc3.12847",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

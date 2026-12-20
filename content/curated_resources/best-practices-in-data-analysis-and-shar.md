@@ -52,5 +52,6 @@
     "doi": "10.1038/nn.4500",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

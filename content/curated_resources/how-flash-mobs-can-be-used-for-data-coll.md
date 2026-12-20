@@ -42,5 +42,6 @@
     "doi": "10.1111/aas.14404",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

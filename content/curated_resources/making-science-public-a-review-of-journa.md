@@ -59,5 +59,6 @@
     "doi": "10.12688/f1000research.133710.1",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

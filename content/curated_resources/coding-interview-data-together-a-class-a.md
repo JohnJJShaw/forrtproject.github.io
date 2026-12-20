@@ -1,5 +1,5 @@
 {
-    "exclude": true,
+    "exclude": "",
     "timestamp": "12/8/2026 15:11:57",
     "title": "Coding Interview Data Together: A Class Activity for Qualitative Methods",
     "link_to_resource": "https://collabcoder.ai/teaching-kit.html",
@@ -40,5 +40,6 @@
     "doi": "",
     "in-clusters": "",
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": true
 }

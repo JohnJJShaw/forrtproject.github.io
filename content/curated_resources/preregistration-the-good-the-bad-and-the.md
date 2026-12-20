@@ -53,5 +53,6 @@
     "doi": "10.31234/osf.io/bcd9t",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

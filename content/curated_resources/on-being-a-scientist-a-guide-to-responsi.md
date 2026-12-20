@@ -47,5 +47,6 @@
     "doi": "10.17226/12192",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

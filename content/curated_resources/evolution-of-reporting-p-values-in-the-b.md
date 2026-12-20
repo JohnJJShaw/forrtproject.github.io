@@ -38,5 +38,6 @@
     "doi": "10.1001/jama.2016.1952",
     "in-clusters": false,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }

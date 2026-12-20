@@ -39,5 +39,6 @@
     "doi": "10.1038/ngeo2283",
     "in-clusters": true,
     "pdf name": "",
-    "apa reference": ""
+    "apa reference": "",
+    "approved": ""
 }
